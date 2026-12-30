@@ -10,28 +10,24 @@ Portfolio: [bernardinolintang.com](https://bernardinolintang.com) · LinkedIn: [
 
 ---
 
-## 🚀 What I Build
+## What I Build
 
-I enjoy taking problems from:
+I like taking a problem that is still unclear, working out what the data and system need to look like, building a first version, and then testing it with real cases. If it does not work well, I would rather find out early and fix it.
 
-**ambiguous requirement → data / system design → prototype → evaluation → usable product**
+Most of my projects are in these areas:
 
-Areas I am particularly interested in:
+- Generative AI and LLM apps
+- Retrieval-augmented generation (RAG)
+- Machine learning mixed with LLMs
+- Data engineering and analytics
+- AI product engineering
+- Checking quality, reliability and whether users can understand the output
 
-- 🤖 **Generative AI & LLM Applications**
-- 🔎 **Retrieval-Augmented Generation (RAG)**
-- 🧠 **Hybrid ML + LLM Systems**
-- 📊 **Data Engineering & Analytics**
-- 🛠️ **AI Product Engineering**
-- ✅ **Evaluation, Reliability & Explainability**
-
-I care about building AI systems that are:
-
-**Grounded · Interpretable · Reliable · Scalable · Useful**
+I want the systems I build to be useful in practice, not just good in a demo. That means the answers should be based on real data, people should be able to understand them, and the system should keep working when the input is messy.
 
 ---
 
-## 💼 Experience
+## Experience
 
 ### IBM Consulting
 **Business Analyst Intern**
@@ -40,130 +36,125 @@ I care about building AI systems that are:
 - Worked on business analysis, requirements and user stories with stakeholders.
 - Built an internal AI tool that turns meetings and transcripts into requirements, decisions, actions and user stories.
 
-### 🏛️ Home Team Science and Technology Agency (HTX)
-**Data Engineer Intern, AI Data Platform & Engineering**  
+### Home Team Science and Technology Agency (HTX)
+**Data Engineer Intern, AI Data Platform and Engineering**
 *May 2026 to Aug 2026*
 
-- Built enterprise **text-document RAG workflows** spanning document ingestion, recursive chunking, embeddings, vector retrieval, object storage, and downstream services.
-- Benchmarked embedding models including **BGE-M3, MXBAI, and Qwen3**, worked with **Milvus**, and investigated schema, gateway, MLflow, and re-ingestion failures to improve system reliability.
+- Built document ingestion and retrieval pipelines for RAG, from taking in documents and splitting them into chunks to searching them and passing results to other services.
+- Compared embedding models and worked on reliability, including how the system handles failed or repeated ingestion.
 
-### 🏦 CPF Board
-**GenAI Product Development Intern**  
+### CPF Board
+**GenAI Product Development Intern**
 *Jan 2026 to May 2026*
 
-- Worked across product, analytics, and engineering teams on a production **GenAI application**.
-- Designed evaluation criteria around **factual accuracy, policy compliance, response quality, and user feedback**, turning poor outcomes into prioritised product improvements.
+- Worked with product, analytics and engineering teams on a GenAI application used in production.
+- Helped define how we checked the answers, including factual accuracy, policy compliance, response quality and user feedback, and used the weak cases to decide what to improve next.
 
-### 🤖 Crayon Data
-**Artificial Intelligence Engineer Intern**  
+### Crayon Data
+**Artificial Intelligence Engineer Intern**
 *Dec 2025 to Jan 2026*
 
-- Built an **LLM-assisted data workflow** that converted unstructured merchant offers into structured, production-ready datasets.
-- Introduced validation, regeneration, deduplication, deterministic IDs, and referential-integrity checks, reducing manual processing effort by **70%+**.
+- Built an LLM workflow that turned unstructured merchant offers into structured datasets that were ready to use.
+- Added validation, regeneration, deduplication and consistency checks. This reduced manual processing effort by 70%+.
 
-### 💳 Superbank
-**Operations (Data Science) Intern**  
+### Superbank
+**Operations (Data Science) Intern**
 *May 2025 to Aug 2025*
 
-- Analysed **50M+ transaction records** and engineered **200+ Python / Snowflake SQL indicators** across behavioural, transaction, device, and operating-system signals for fraud and risk analysis.
-- Refactored complex SQL workflows into reusable modules, improving processing efficiency by approximately **40%**, while investigating anomalous customer patterns.
+- Analysed 50M+ transaction records and built 200+ indicators in Python and Snowflake SQL for fraud and risk analysis, using behaviour, transaction, device and operating system signals.
+- Reworked complex SQL into reusable modules and improved processing efficiency by about 40%, while looking into unusual customer patterns.
 
 ---
 
-## 🏆 Selected Projects & Competitions
+## Selected Projects and Competitions
 
-### 🥇 IntelliCompany AI - NUS Datathon 2026
-**1st Place out of 86 teams · Team Lead & Full-Stack AI Developer**
+### IntelliCompany AI, NUS Datathon 2026
+**1st Place out of 86 teams · Team Lead and Full-Stack AI Developer**
 
-An explainable company-intelligence platform combining structured analytics, machine learning, and grounded LLM reasoning.
+A platform for comparing companies and asking questions about them, with the data shown behind the answers.
 
-**What we built**
-- Analysed **8,500+ companies** using **20+ engineered business and technology indicators**.
-- Applied **K-Prototypes clustering** for peer segmentation.
-- Built geographic and peer-benchmarking analytics for decision support.
-- Integrated an evidence-grounded **Llama 3.3 70B** analyst for natural-language company analysis.
-- Coordinated data, backend, frontend, AI, and visualisation workstreams under competition deadlines.
+- Analysed 8,500+ companies using 20+ business and technology indicators.
+- Used K-Prototypes clustering to group similar companies.
+- Built views for comparing companies by location and against similar peers.
+- Added an LLM analyst that answers questions in plain language using the data as evidence.
+- Coordinated the data, backend, frontend, AI and visualisation work under competition deadlines.
 
 **Stack:** Python · React · FastAPI · Llama 3.3 70B · K-Prototypes · Docker
 
 ---
 
-### 🥈 BlazeReport
+### BlazeReport
 **2nd Place out of 87 teams**
 
 ---
 
-### 🥈 SmartLogParser - Micron × AI Singapore National AI Student Challenge
-**2nd Place out of 17 teams · AI & Full-Stack Developer**
+### SmartLogParser, Micron x AI Singapore National AI Student Challenge
+**2nd Place out of 17 teams · AI and Full-Stack Developer**
 
-A data platform for processing and validating heterogeneous semiconductor equipment logs.
+Semiconductor tools produce logs in many different formats, and engineers cannot read them by hand at scale. SmartLogParser works out the format, parses the logs into one clean structure, and shows the results on a dashboard.
 
-- Built support for **7+ semiconductor log formats** with automated parsing, schema normalisation, structured outputs, and LLM fallback.
-- Implemented **SHA-256 deduplication, failed-record handling, golden-run comparison, drift detection, and regression-style checks**.
-- Built the platform using **React / TypeScript, FastAPI, and PostgreSQL**.
+Live demo: [smart-log-parser.vercel.app](https://smart-log-parser.vercel.app)
 
-**Focus:** Data Engineering · AI-assisted Parsing · Reliability · Operational Analytics
+- Built support for 7+ semiconductor log formats, with automated parsing, a common structure for the output, and an LLM fallback for cases the normal parser could not handle.
+- Added deduplication, handling for failed records, comparison against known good runs, and checks for drift and regressions.
+- Built it with React, TypeScript, FastAPI and PostgreSQL.
 
 ---
 
-### 🩺 Medical Insurance Cost Prediction - NUS Hackathon 2025
+### Medical Insurance Cost Prediction, NUS Hackathon 2025
 **Top 3 out of 40 teams · Machine Learning Lead**
 
-- Compared **regularised regression, Random Forest, and XGBoost** using cross-validation and achieved **R² > 0.85**.
-- Applied **SHAP** and Equalized Odds analysis to evaluate explainability and fairness trade-offs.
-
-**Focus:** Predictive Analytics · Explainable ML · Responsible AI
+- Compared regularised regression, Random Forest and XGBoost using cross-validation, with R² above 0.85.
+- Used SHAP and Equalized Odds analysis to check whether the model was explainable and fair across groups.
 
 ---
 
-### 🎯 Recommendation System - NUS Datathon 2025
+### Recommendation System, NUS Datathon 2025
 **Top 5 out of 75 teams · Machine Learning Developer**
 
-- Built an advisor-client ranking system achieving **98.59% Precision@5** and **100% Recall@5**.
-- Analysed ranking errors and false-positive / false-negative trade-offs to identify where recommendation quality degraded.
-
-**Focus:** Recommendation Systems · Ranking · Evaluation
+- Built a system to rank advisors for clients and evaluated how well the rankings worked.
+- Looked closely at the ranking mistakes, including false positives and false negatives, to see where the recommendations got worse.
 
 ---
 
-## 🧪 Independent Products
+## Independent Products
 
-### 💼 CoverCraft
+### CoverCraft
 
-A live AI-powered product that transforms a candidate's experience and a job description into tailored application materials.
+CoverCraft is an application pack builder. You save your experience once, then it helps turn a job description into a tailored resume and cover letter. It checks the claims in the documents against the evidence you saved, so it should not invent facts about you.
 
-- Built structured prompting and generation workflows for resume and cover-letter creation.
-- Added editing, validation, consistency checks, and refinement flows so users retain control over generated outputs.
+Live demo: [cover-letter-maker-one.vercel.app](https://cover-letter-maker-one.vercel.app)
 
-**Focus:** LLM Product Engineering · Prompt Engineering · UX · Full-Stack Development
+### FlatFair
 
----
+FlatFair helps first time HDB resale buyers check if a flat price looks fair and whether they can afford it. It uses official Singapore open data.
 
-## 🧠 How I Think About AI Systems
+Live demo: [flatfair-nine.vercel.app](https://flatfair-nine.vercel.app)
 
-When building AI applications, I generally optimise for:
+### COE Compass
 
-1. **Grounding before generation**  
-   Give models authoritative context instead of relying on parametric knowledge.
+COE Compass forecasts Singapore COE premiums and explains the uncertainty in plain English, so buyers can plan instead of guessing.
 
-2. **Evaluation before scaling**  
-   Define what "good" means before automating more of the workflow.
+### BiteLog
 
-3. **Hybrid systems where appropriate**  
-   Use deterministic software, traditional ML, retrieval, and LLMs for the tasks each handles best.
-
-4. **Explainability for business decisions**  
-   Outputs should be understandable, especially when users need to act on them.
-
-5. **Human oversight for high-impact workflows**  
-   Automation should augment judgment rather than blindly replace it.
-
-6. **Reliability as a product feature**  
-   Validation, error handling, observability, and testing matter as much as the model itself.
+BiteLog is a Telegram bot for logging meals from a photo or a short message. It estimates calories and macros and tells you if you are in a deficit.
 
 ---
 
-## 🛠️ Tech Stack
+## How I Think About AI Systems
+
+A few things I try to keep in mind when I build with AI:
+
+- Give the model real context to work from. Do not just hope it already knows the answer.
+- Decide what a good result looks like, and check quality before making the workflow bigger.
+- Use normal software or traditional machine learning where they work better than an LLM.
+- Make the output easy to understand, especially when someone has to act on it.
+- Keep a human in the loop for important decisions. Automation should help people judge, not replace their judgment without checks.
+- Treat reliability as part of the product. Validation, error handling and testing matter as much as the model.
+
+---
+
+## Tech Stack
 
 ### Languages
 
@@ -188,7 +179,7 @@ When building AI applications, I generally optimise for:
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
-### Web & Infrastructure
+### Web and Infrastructure
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -198,29 +189,20 @@ When building AI applications, I generally optimise for:
 
 ---
 
-## 🌱 Currently Exploring
+## Currently Exploring
 
-- Agentic AI and tool-using LLM workflows
+- Agentic AI and LLM workflows that can use tools
 - AI evaluation and reliability
 - Vector databases and retrieval systems
-- AI-native product development
-- Data infrastructure for intelligent applications
+- Building AI products that people actually use
+- Data infrastructure for AI applications
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 I am looking for graduate roles from July 2027 in product management, product analytics and applied AI.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bernardino-lintang/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_Projects-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bernardinolintang.com)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lintangbernardino@gmail.com)
-
----
-
-## 📈 GitHub Activity
-
-![Bernardino's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=bernardinolintang&theme=github-dark)
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bernardinolintang&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bernardinolintang&layout=compact&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
