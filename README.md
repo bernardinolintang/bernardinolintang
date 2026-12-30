@@ -1,14 +1,12 @@
-# 👋 Hi, I'm Bernardino Lintang
+# Hi, I am Bernardino Lintang
 
-**Final-year Data Science & Analytics student at the National University of Singapore (NUS), graduating June 2027.**
+I am a final year Data Science and Analytics student at NUS, graduating in 2027.
 
-I build at the intersection of **AI, data, and product engineering** — turning messy real-world data and workflows into reliable, explainable, and usable systems.
+I build AI and data products. Most of my work sits between product, data and engineering. I like starting from a messy real problem, building something people can use, then checking if it actually works.
 
-My experience spans **enterprise GenAI, RAG, data engineering, fraud analytics, AI product development, and full-stack applications** across HTX, CPF Board, Crayon Data, and Superbank.
+I have interned at IBM Consulting, HTX, CPF Board, Crayon Data and Superbank. I am looking for graduate roles from July 2027 in product management, product analytics and applied AI.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bernardino-lintang/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://bernardino-lintang-website.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:lintangbernardino@gmail.com)
+Portfolio: [bernardinolintang.com](https://bernardinolintang.com) · LinkedIn: [linkedin.com/in/bernardino-lintang](https://www.linkedin.com/in/bernardino-lintang/)
 
 ---
 
@@ -35,30 +33,37 @@ I care about building AI systems that are:
 
 ## 💼 Experience
 
+### IBM Consulting
+**Business Analyst Intern**
+*Sep 2026 to Dec 2026 · Singapore*
+
+- Worked on business analysis, requirements and user stories with stakeholders.
+- Built an internal AI tool that turns meetings and transcripts into requirements, decisions, actions and user stories.
+
 ### 🏛️ Home Team Science and Technology Agency (HTX)
 **Data Engineer Intern, AI Data Platform & Engineering**  
-*May 2026 – Aug 2026*
+*May 2026 to Aug 2026*
 
 - Built enterprise **text-document RAG workflows** spanning document ingestion, recursive chunking, embeddings, vector retrieval, object storage, and downstream services.
 - Benchmarked embedding models including **BGE-M3, MXBAI, and Qwen3**, worked with **Milvus**, and investigated schema, gateway, MLflow, and re-ingestion failures to improve system reliability.
 
 ### 🏦 CPF Board
 **GenAI Product Development Intern**  
-*Jan 2026 – May 2026*
+*Jan 2026 to May 2026*
 
 - Worked across product, analytics, and engineering teams on a production **GenAI application**.
 - Designed evaluation criteria around **factual accuracy, policy compliance, response quality, and user feedback**, turning poor outcomes into prioritised product improvements.
 
 ### 🤖 Crayon Data
 **Artificial Intelligence Engineer Intern**  
-*Dec 2025 – Jan 2026*
+*Dec 2025 to Jan 2026*
 
 - Built an **LLM-assisted data workflow** that converted unstructured merchant offers into structured, production-ready datasets.
 - Introduced validation, regeneration, deduplication, deterministic IDs, and referential-integrity checks, reducing manual processing effort by **70%+**.
 
 ### 💳 Superbank
 **Operations (Data Science) Intern**  
-*May 2025 – Aug 2025*
+*May 2025 to Aug 2025*
 
 - Analysed **50M+ transaction records** and engineered **200+ Python / Snowflake SQL indicators** across behavioural, transaction, device, and operating-system signals for fraud and risk analysis.
 - Refactored complex SQL workflows into reusable modules, improving processing efficiency by approximately **40%**, while investigating anomalous customer patterns.
@@ -67,8 +72,8 @@ I care about building AI systems that are:
 
 ## 🏆 Selected Projects & Competitions
 
-### 🥇 IntelliCompany AI — NUS Datathon 2026
-**1st Place among 86 Teams · Team Lead & Full-Stack AI Developer**
+### 🥇 IntelliCompany AI - NUS Datathon 2026
+**1st Place out of 86 teams · Team Lead & Full-Stack AI Developer**
 
 An explainable company-intelligence platform combining structured analytics, machine learning, and grounded LLM reasoning.
 
@@ -83,21 +88,13 @@ An explainable company-intelligence platform combining structured analytics, mac
 
 ---
 
-### 🥈 BlazeReport — SCDF × Dell Lifesavers' Innovation Challenge
-**2nd Place among 87 Teams · Product Lead / Multimodal AI Developer**
-
-An AI-assisted fire-investigation product designed around real investigator workflows.
-
-- Converted **voice notes, scene photographs, floor plans, and evidence** into structured investigation workflows and reports.
-- Designed and iterated **60+ incident fields**, evidence-capture flows, photo-analysis tools, floor-plan interactions, and human-review mechanisms based on practitioner feedback.
-- Balanced automation with **evidence quality, usability, and human oversight** in a high-stakes operational setting.
-
-**Focus:** AI Product Design · Multimodal AI · Workflow Automation · Human-in-the-Loop AI
+### 🥈 BlazeReport
+**2nd Place out of 87 teams**
 
 ---
 
-### 🥈 SmartLogParser — Micron × AI Singapore National AI Student Challenge
-**2nd Place among 17 Teams · AI & Full-Stack Developer**
+### 🥈 SmartLogParser - Micron × AI Singapore National AI Student Challenge
+**2nd Place out of 17 teams · AI & Full-Stack Developer**
 
 A data platform for processing and validating heterogeneous semiconductor equipment logs.
 
@@ -109,8 +106,8 @@ A data platform for processing and validating heterogeneous semiconductor equipm
 
 ---
 
-### 🩺 Medical Insurance Cost Prediction — NUS Hackathon 2025
-**Top 3 among 40 Teams · Machine Learning Lead**
+### 🩺 Medical Insurance Cost Prediction - NUS Hackathon 2025
+**Top 3 out of 40 teams · Machine Learning Lead**
 
 - Compared **regularised regression, Random Forest, and XGBoost** using cross-validation and achieved **R² > 0.85**.
 - Applied **SHAP** and Equalized Odds analysis to evaluate explainability and fairness trade-offs.
@@ -119,8 +116,8 @@ A data platform for processing and validating heterogeneous semiconductor equipm
 
 ---
 
-### 🎯 Recommendation System — NUS Datathon 2025
-**Top 5 among 75 Teams · Machine Learning Developer**
+### 🎯 Recommendation System - NUS Datathon 2025
+**Top 5 out of 75 teams · Machine Learning Developer**
 
 - Built an advisor-client ranking system achieving **98.59% Precision@5** and **100% Recall@5**.
 - Analysed ranking errors and false-positive / false-negative trade-offs to identify where recommendation quality degraded.
@@ -213,12 +210,10 @@ When building AI applications, I generally optimise for:
 
 ## 📫 Let's Connect
 
-I'm interested in opportunities across:
-
-**AI Product · Product Management · Data Science · Data Engineering · Applied AI**
+I am looking for graduate roles from July 2027 in product management, product analytics and applied AI.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bernardino-lintang/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_Projects-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bernardino-lintang-website.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_Projects-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bernardinolintang.com)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lintangbernardino@gmail.com)
 
 ---
