@@ -1,6 +1,6 @@
 # Hi, I am Bernardino Lintang
 
-I am a final year Data Science and Analytics student at NUS, graduating in 2027.
+I am a final year Data Science and Analytics student at NUS, graduating in June 2027.
 
 I build AI and data products. Most of my work sits between product, data and engineering. I like starting from a messy real problem, building something people can use, then checking if it actually works.
 
@@ -33,36 +33,45 @@ I want the systems I build to be useful in practice, not just good in a demo. Th
 **Business Analyst Intern**
 *Sep 2026 to Dec 2026 · Singapore*
 
-- Worked on business analysis, requirements and user stories with stakeholders.
-- Built an internal AI tool that turns meetings and transcripts into requirements, decisions, actions and user stories.
+- Worked with business and technical stakeholders to understand requirements, look at existing workflows, and turn discussions into user stories, acceptance criteria and implementation notes.
+- Built an internal AI Meeting Intelligence prototype with Next.js, MERaLiON, IBM watsonx and Cloudant. It turns meeting recordings and transcripts into structured requirements, decisions and follow up actions.
+- Looked at how enterprise applications, APIs and event driven systems depend on each other, using graph based approaches to help with impact analysis and give AI development tools better context.
+- Set up repeatable ways to test how reliable AI generated technical answers were, checked the findings against source material, and shared recommendations with stakeholders.
 
 ### Home Team Science and Technology Agency (HTX)
 **Data Engineer Intern, AI Data Platform and Engineering**
 *May 2026 to Aug 2026*
 
-- Built document ingestion and retrieval pipelines for RAG, from taking in documents and splitting them into chunks to searching them and passing results to other services.
-- Compared embedding models and worked on reliability, including how the system handles failed or repeated ingestion.
+- Built Python data pipelines for enterprise RAG systems, covering document and image ingestion, chunking, embeddings, vector storage and retrieval.
+- Connected the processing workflows to S3 compatible object storage, Docker and Kubernetes, so unstructured documents and images could be turned into searchable knowledge.
+- Compared embedding and reranking models to see which retrieval setup worked better.
+- Looked into ingestion failures, vector schema issues and service reliability problems, documented the root causes, and helped fix them.
 
 ### CPF Board
 **GenAI Product Development Intern**
 *Jan 2026 to May 2026*
 
-- Worked with product, analytics and engineering teams on a GenAI application used in production.
-- Helped define how we checked the answers, including factual accuracy, policy compliance, response quality and user feedback, and used the weak cases to decide what to improve next.
+- Built full stack GenAI features for a customer service training simulator using Next.js, FastAPI, PostgreSQL, pgvector and LangGraph.
+- Built workflows for admins, trainers and trainees, including interactive conversation simulations, WebSocket communication, evaluation and feedback.
+- Built automated LLM evaluation workflows to check factual accuracy, policy compliance and response quality in simulated customer service conversations.
+- Worked with product and engineering teams to look into UX issues, API errors and inconsistent AI responses, and turn the findings into improvements for the training journey.
 
 ### Crayon Data
 **Artificial Intelligence Engineer Intern**
-*Dec 2025 to Jan 2026*
+*Dec 2025 to Jan 2026 · Chennai*
 
-- Built an LLM workflow that turned unstructured merchant offers into structured datasets that were ready to use.
-- Added validation, regeneration, deduplication and consistency checks. This reduced manual processing effort by 70%+.
+- Built an LLM assisted data ingestion workflow that turned unstructured merchant offers into standardised, structured datasets for downstream use.
+- Added schema validation, mandatory field checks, deterministic IDs and deduplication to stop invalid or duplicate records.
+- Added regeneration and exception handling so AI generated outputs could be corrected, checked and reused. This reduced manual processing effort by more than 70%.
 
 ### Superbank
 **Operations (Data Science) Intern**
-*May 2025 to Aug 2025*
+*May 2025 to Aug 2025 · Jakarta*
 
-- Analysed 50M+ transaction records and built 200+ indicators in Python and Snowflake SQL for fraud and risk analysis, using behaviour, transaction, device and operating system signals.
-- Reworked complex SQL into reusable modules and improved processing efficiency by about 40%, while looking into unusual customer patterns.
+- Analysed transaction and behaviour data with Python and Snowflake SQL to find unusual customer activity and support fraud risk monitoring. The work covered 50M+ transaction records.
+- Built 200+ fraud related indicators across transaction frequency, customer behaviour, device information and operating system inconsistencies.
+- Reworked complex SQL into reusable modules and snapshot based workflows, improving processing efficiency by about 40% and making the analysis easier to repeat.
+- Documented feature definitions and shared findings with data science and business stakeholders.
 
 ---
 
@@ -72,6 +81,8 @@ I want the systems I build to be useful in practice, not just good in a demo. Th
 **1st Place out of 86 teams · Team Lead and Full-Stack AI Developer**
 
 A platform for comparing companies and asking questions about them, with the data shown behind the answers.
+
+Live demo: [nus-datathon-2026.vercel.app](https://nus-datathon-2026.vercel.app)
 
 - Analysed 8,500+ companies using 20+ business and technology indicators.
 - Used K-Prototypes clustering to group similar companies.
@@ -117,13 +128,46 @@ Live demo: [smart-log-parser.vercel.app](https://smart-log-parser.vercel.app)
 
 ---
 
+### PathwaySG, SimplifyNext Agentic AI Hackathon 2026
+**Top 40 out of 100 teams**
+
+PathwaySG helps Singapore families work through school admissions and education pathways using official education data. I built a six stage journey covering discovery, understanding, comparison, planning, monitoring and replanning.
+
+It started with 182 primary schools and now also covers 147 secondary schools, post-secondary options including 157 diplomas and 22 junior colleges, and 188 degree programmes.
+
+Live demo: [pathwaysg.vercel.app](https://pathwaysg.vercel.app)
+
+**Stack:** Next.js · TypeScript · SQLite · Groq · Firestore
+
+---
+
+### Careerlingo, LinkedIn Career Trailblazer Camp AI Hackathon
+**Top 5 out of 14 teams · Team LingoLabs**
+
+Careerlingo is a gamified career development app that turns broad career goals into daily 10 minute missions, with progress tracking and evidence of completed tasks that can go into a portfolio. I presented the product and contributed to building it with my team.
+
+---
+
+### Don't Get Played, SCOGA x NCADA Anti-Drug Jam 2026
+**Top 8 out of 150+ participants · Team BOB**
+
+Our team built Don't Get Played, an interactive arcade game to promote anti-drug awareness among Singapore youths. It uses mini-games, reflex based challenges and score based progression, and we demonstrated it to players at the showcase.
+
+---
+
 ## Independent Products
 
 ### CoverCraft
 
 CoverCraft is an application pack builder. You save your experience once, then it helps turn a job description into a tailored resume and cover letter. It checks the claims in the documents against the evidence you saved, so it should not invent facts about you.
 
-Live demo: [cover-letter-maker-one.vercel.app](https://cover-letter-maker-one.vercel.app)
+Live demo: [cover-letter-maker-one.vercel.app](https://cover-letter-maker-one.vercel.app) · GitHub: [Cover-Letter-Maker](https://github.com/bernardinolintang/Cover-Letter-Maker)
+
+### Orbit
+
+Orbit is an AI photography assistant prototype. I co-founded it and worked on the product side. We did about 20 user interviews to understand what people struggle with when taking photos, then built a mobile prototype with real time composition and positioning guidance, visual overlays, haptic feedback and interactive camera controls.
+
+**Stack:** Expo · React Native · TypeScript
 
 ### FlatFair
 
